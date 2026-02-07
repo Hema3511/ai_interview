@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AceIt - AI Virtual Interviewer",
+  "description": "A high-fidelity AI-powered mock interview platform that simulates realistic professional interactions, provides real-time adaptive questioning, and delivers comprehensive performance feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
